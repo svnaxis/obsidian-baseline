@@ -8677,19 +8677,10 @@ body.layout-frame.is-tablet .workspace-drawer-inner {
   padding-block: 0px 16px;
 }
 
-body:is(.layout-baseline, :not(.css-settings-manager), .layout-fusion):not(.is-mobile) .workspace:not(.is-primary-sidedock-open):not(.is-secondary-sidedock-open) .mod-root {
-  padding-bottom: 0;
-}
-body:is(.layout-baseline, :not(.css-settings-manager), .layout-fusion):not(.is-mobile).show-ribbon .workspace:not(.is-primary-sidedock-open):not(.is-secondary-sidedock-open) .mod-root .workspace-tab-container {
-  border-top-left-radius: var(--tab-radius);
-}
-body:is(.layout-baseline, :not(.css-settings-manager), .layout-fusion):not(.is-mobile) .workspace:not(.is-primary-sidedock-open):not(.is-secondary-sidedock-open) .mod-root .workspace-tab-container {
-  border-radius: 0;
-}
-body:is(.layout-baseline, :not(.css-settings-manager), .layout-fusion):not(.is-mobile):not(.show-ribbon:not(.hover-ribbon)) .workspace:not(.is-primary-sidedock-open).is-secondary-sidedock-open .mod-root {
+body:is(.layout-baseline, :not(.css-settings-manager), .layout-fusion):not(.is-mobile):not(.show-ribbon:not(.hover-ribbon)) .workspace:not(.is-primary-sidedock-open) .mod-root {
   margin-left: 8px;
 }
-body:is(.layout-baseline, :not(.css-settings-manager), .layout-fusion):not(.is-mobile) .workspace.is-primary-sidedock-open:not(.is-secondary-sidedock-open) .mod-root {
+body:is(.layout-baseline, :not(.css-settings-manager), .layout-fusion):not(.is-mobile) .workspace:not(.is-secondary-sidedock-open) .mod-root {
   margin-right: 8px;
 }
 body:is(.layout-baseline, :not(.css-settings-manager), .layout-fusion):not(.is-mobile):not(.status-bar-full) .mod-root {
